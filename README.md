@@ -197,8 +197,6 @@ The repository documents how an AI-supported learning environment operates withi
 
 ### Reference Experiment
 
-### Reference Experiment
-
 **Logan — AI-Only Supplementary Coaching Longitudinal Study**
 
 A longitudinal case examining how structured AI coaching supports academic reasoning, independent learning, and cross-domain development alongside formal international-school education.
