@@ -3,12 +3,25 @@
 ![thinking-progression](https://github.com/user-attachments/assets/54a61edb-f68c-452f-a5f5-bf5c0c32a46b)
 ### What you are seeing
 
-A real transition from answering → thinking, observed through a live learning system.
-The repository now includes both success signals and boundary-condition cases.  
-JY-OS documents not only how students improve, but also why learning systems continue, pause, exit, transfer, or fail to stabilize.
+A longitudinal AI-supported learning experiment examining how structured coaching protocols influence reasoning, academic execution, and independent learning.
 
-Not theory.  
-Observed.
+JY-OS documents both learning progress and system limitations through real student cases.
+
+Current evidence includes:
+
+- **Skill Development:** Observable improvements in reading judgment, writing control, and evidence-based reasoning.
+- **Learning Continuity:** How consistent execution, interruptions, and minimum training frequency affect the availability of learning evidence.
+- **Independent Transfer:** Whether students can apply acquired reasoning skills to unfamiliar tasks without coaching support.
+- **Assessment Calibration:** Whether AI Coach evaluations correspond to independently assessed school performance.
+- **Protocol Evolution:** How observed errors and assessment gaps lead to targeted improvements in coaching procedures.
+
+The central research objective is not to demonstrate that AI can replace teachers.
+
+It is to investigate whether structured, low-time AI coaching can provide effective supplementary learning support while preserving student independence and time for life outside academics.
+
+**Learning improvement is measured through evidence, not coaching scores alone.**
+
+> AI supports learning. Independent performance validates it.
 
 > Same brain. Different outcomes.
 
@@ -184,10 +197,27 @@ The repository documents how an AI-supported learning environment operates withi
 
 ### Reference Experiment
 
-• **Logan AI Learning Experiment**  
-A longitudinal IB/MYP learning experiment observing how AI-assisted cognitive infrastructure supports reasoning transfer, subject integration, and independent judgment.
+### Reference Experiment
 
-Logan functions as a high-alignment reference case, showing what happens when execution, family alignment, rubric calibration, AI coaching, and cognitive architecture reinforce each other.
+**Logan — AI-Only Supplementary Coaching Longitudinal Study**
+
+A longitudinal case examining how structured AI coaching supports academic reasoning, independent learning, and cross-domain development alongside formal international-school education.
+
+The coaching system operates across English, Mathematics, Science, and Individuals & Societies without additional private tutoring or cram-school instruction.
+
+The designed schedule consists of ten short weekly sessions, each under 30 minutes, including academic coaching, metacognitive reflection, and learning documentation.
+
+Current evidence demonstrates strong performance in selected AI-coached tasks, alongside unresolved gaps in independent assessment execution and transfer to formal school evaluations.
+
+The study therefore examines both the potential and limitations of low-time AI-supported supplementary learning.
+
+**Primary research question:**
+
+Can structured AI coaching support sustained academic development while reducing reliance on additional tutoring time, without replacing teachers or compromising independent thinking?
+
+**Current validation priority:**
+
+AI Coach Performance → Independent School Assessment → Gap Diagnosis → Protocol Calibration → Transfer Verification
 
 ➡️ Open Documentation  
 [Logan AI Learning Experiment](case_studies/logan-ai-learning-experiment.md)
